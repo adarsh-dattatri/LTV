@@ -158,16 +158,14 @@ def get_anchor_dates(mode, output_table):
 # Global variable to store config
 _global_config = None
 
-def get_config(brand='GAP', mode='train', country='US', env='dev', env_feature_store='DEV'):
+def get_config(brand='GAP'):
     """
     Get configuration based on brand
     
     Args:
         brand: str, Brand name ('GAP', 'AT', etc.)
         mode: str, Mode ('train' or 'inference')
-        country: str, Country code ('US', 'CA', etc.)
-        env: str, Environment ('dev', 'stage', 'prod')
-        env_feature_store: str, Feature store environment ('DEV', 'PROD', 'STAGE')
+        
     Returns:
         dict: Configuration dictionary
     """
