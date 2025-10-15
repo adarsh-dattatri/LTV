@@ -91,7 +91,7 @@ def get_anchor_dates(mode, output_table):
             print(f"Checking for table: catalog={catalog}, schema={schema}, table={table}")
             
             # Check if table exists using case-insensitive comparison
-            tables = spark.sql(f"SHOW TABLES IN {catalog}.{schema}")
+            #tables = spark.sql(f"SHOW TABLES IN {catalog}.{schema}")
             table_exists = tables.filter(
                 F.lower(tables.tableName) == table.lower()
             ).count() > 0
